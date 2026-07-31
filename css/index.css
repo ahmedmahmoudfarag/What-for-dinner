@@ -1,0 +1,242 @@
+
+.main-color{
+color: #FD4326;
+}
+.text-yellow{
+    color: #FDC700;
+}
+.text-red{
+    color: #F54900;
+}
+.text-darkviolet{
+color: #9F0761;
+}
+.text-brightred{
+    color:#EB000B;
+}
+.text-orangeee{
+    color: #FF6900;
+}
+.text-burgundy{
+    color:#FB2C36 ;
+}
+.text-blueeee{
+    color:#2B7FFF;
+}
+.bg-warining1{
+    background-color: #FEF2F2;
+}
+.bg-lightred{
+    background-color: #FFEDD4;
+}
+.bg-darkred{
+    background-color: #FFD6A7;
+}
+.bg-darkorange{
+    background-color: #E17100;
+}
+.bg-maincolor{
+background-color: #FD4326;
+}
+.bg-web{
+    background-color: #FFFCEB;
+}
+.boxshadow{
+    box-shadow: inset 4px 0 #FFB900;
+}
+.hoverrr{
+transition: all .1s;
+}
+.hoverrr:hover{
+    background-color: #FFD6A7;
+}
+.text-darkred{
+    color: #E7000B
+}
+.text-green{
+    color: #00A63E;
+}
+.text-darkgreen{
+    color: #079186;
+}
+.bg-lightgreen{
+    background-color: #DBFCE7;
+}
+.text-pink{
+    color: #E60076;
+}
+.bg-pink{
+    background-color: #FCE7F3;
+}
+.bg-darkred{
+    background-color: #FFE2E2;
+}
+.text-darkyellow{
+    color: #D08700;
+}
+.bg-dyellow{
+    background-color: #FEF9C2;
+}
+.bg-mainhero{
+    background-color: #FEFBEA;
+}
+.bg-maincolor2{  
+    background-color: #FF6900;
+}
+.border-orange{
+    border-bottom-color: orange;
+}
+.bg-gray{
+    background-color: #F9FAFB;
+}
+.text-blue{
+    color: #155DFC;
+}
+.text-darkblue{
+    color: #1464EC;
+}
+.bg-lightblue{
+    background-color: #DBEAFE;
+}
+.h-20{
+    width: 20%;
+}
+.p-45{
+padding: 30px;
+}
+
+.heightparent{
+    height: 750px;
+}
+.hovernav{
+    color: #4A5565;
+    transition: 100ms;
+    cursor: pointer;
+}
+.hovernav:hover{
+    color: #F54900;
+}
+.cursor-pointer {
+    cursor: pointer;
+}
+.parent{
+    box-shadow: 0 10px 20px #DCDAC8;
+}
+.image1{
+    width: 50px;
+    height: 50px;
+    border: 2px solid #E58A2A;
+    border-radius: 50%;
+    padding: 1px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.image1 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.boxshadow>p>span{
+padding: 3px;
+}
+.left{
+    width: 40%;
+    background-image: url(../images/burger.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.child1{
+    top: 20px;
+    left: 20px;
+ }
+ .child2{
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+ }
+ .right{
+    width: 60%;
+ }
+
+.scrolll {
+    height: 370px;
+    overflow-y: auto;
+}
+.scrolll1{
+   overflow-y: auto;
+}
+
+.scrolll::-webkit-scrollbar,
+.scrolll1::-webkit-scrollbar {
+    width: 6px;
+}
+
+.scrolll::-webkit-scrollbar-thumb,
+.scrolll1::-webkit-scrollbar-thumb {
+    background: #FFDBD2;
+    border-radius: 20px;
+}
+
+.scrolll::-webkit-scrollbar-thumb:hover,
+.scrolll1::-webkit-scrollbar-thumb:hover {
+    background: #B46653;
+}
+
+.nav-link{
+    color:#969CA7;
+    margin: auto;
+}
+.nav-pills .nav-link.active {
+    color: #F54900 !important;
+    background-color: white !important;
+    border-bottom: 2px solid #F54900;
+    border-radius: 0 !important;
+
+}
+.nav-pills .nav-link.active:hover{
+    color:#364153 !important;
+
+}
+
+.nav-link:focus, .nav-link:hover {
+    color:#364153;
+}
+.buttuonn{
+    width: fit-content;
+    color: white;
+    background: linear-gradient(to right, #FF6500, #FB3035);
+    border-radius: 14px ;
+    padding: 12px 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 200ms;
+
+}
+.buttuonn:hover{
+    background: #ED2600;
+    transform: scale(1.04);
+}
+
+.warining{
+    box-shadow: inset 4px 0 #FB2C36;
+}
+ /* عرض الـ Scroll */
+/* ::-webkit-scrollbar {
+    width: 10px;
+} */
+
+/* الخلفية */
+/* ::-webkit-scrollbar-track {
+    background: #f1f1f1;
+} */
+
+/* الجزء اللي بيتحرك */
+/* ::-webkit-scrollbar-thumb {
+    background: #EB5F17;
+    border-radius: 10px;
+} */
+
+/* عند الـ Hover */
